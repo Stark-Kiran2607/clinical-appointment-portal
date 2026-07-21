@@ -1,0 +1,116 @@
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --danger: #dc2626;
+  --bg: #f5f7fb;
+  --card-bg: #ffffff;
+  --border: #e2e8f0;
+  --text: #1e293b;
+  --muted: #64748b;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app-shell { min-height: 100vh; display: flex; flex-direction: column; }
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 32px;
+  background: var(--card-bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.brand { font-weight: 700; font-size: 1.2rem; color: var(--primary); text-decoration: none; }
+
+.nav-links { display: flex; align-items: center; gap: 18px; }
+.nav-links a { color: var(--text); text-decoration: none; font-weight: 500; }
+.nav-links a:hover { color: var(--primary); }
+
+.user-chip { color: var(--muted); font-size: 0.9rem; }
+
+.link-btn {
+  background: none; border: none; color: var(--primary); cursor: pointer;
+  font-weight: 500; font-size: 1rem; padding: 0;
+}
+
+.content { flex: 1; max-width: 960px; width: 100%; margin: 0 auto; padding: 32px 20px; }
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+
+.auth-card { max-width: 380px; margin: 40px auto; }
+
+form label { display: block; margin-bottom: 14px; font-size: 0.9rem; color: var(--muted); }
+form input, form select {
+  display: block; width: 100%; margin-top: 4px; padding: 9px 10px;
+  border: 1px solid var(--border); border-radius: 6px; font-size: 1rem;
+}
+
+.inline-form { display: flex; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+.inline-form label { margin-bottom: 0; }
+
+button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+button:hover:not(:disabled) { background: var(--primary-dark); }
+button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.btn-danger { background: var(--danger); }
+.btn-danger:hover:not(:disabled) { background: #b91c1c; }
+
+.btn-link {
+  display: inline-block; margin-top: 8px; color: var(--primary);
+  font-weight: 600; text-decoration: none;
+}
+
+.back-link { display: inline-block; margin-bottom: 12px; color: var(--muted); text-decoration: none; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+
+.doctor-card h3 { margin: 0 0 4px; }
+.muted { color: var(--muted); margin: 0 0 10px; font-size: 0.9rem; }
+
+.slot-card { display: flex; flex-direction: column; gap: 10px; }
+.slot-time { font-weight: 500; }
+
+.table { width: 100%; border-collapse: collapse; background: var(--card-bg); border-radius: 10px; overflow: hidden; }
+.table th, .table td { padding: 12px 14px; border-bottom: 1px solid var(--border); text-align: left; font-size: 0.92rem; }
+.table th { background: #f1f5f9; color: var(--muted); font-weight: 600; }
+
+.action-row { display: flex; gap: 8px; }
+
+.badge { padding: 3px 10px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; }
+.badge-pending { background: #fef3c7; color: #92400e; }
+.badge-approved { background: #d1fae5; color: #065f46; }
+.badge-rejected { background: #fee2e2; color: #991b1b; }
+.badge-cancelled { background: #e2e8f0; color: #475569; }
+
+.error-banner {
+  background: #fee2e2; color: #991b1b; padding: 10px 14px;
+  border-radius: 6px; margin-bottom: 16px; font-size: 0.9rem;
+}
+.success-banner {
+  background: #d1fae5; color: #065f46; padding: 10px 14px;
+  border-radius: 6px; margin-bottom: 16px; font-size: 0.9rem;
+}
